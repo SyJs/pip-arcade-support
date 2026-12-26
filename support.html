@@ -7,29 +7,76 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:720px;padding:32px 20px 64px;font:17px/1.72 system-ui,sans-serif;color:#f5f6ff;background:#101529}a{color:#81eac0}nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav strong{color:#ffd264;margin-right:auto}img{image-rendering:pixelated;border-radius:15px}h1,h2,h3{line-height:1.25}h1{font-size:36px;margin-top:42px}h2{margin-top:32px}h3{color:#ffd264;font-size:18px;margin:24px 0 6px}p{margin:8px 0 16px;color:#d4dcf5}section{margin-top:38px;padding-top:16px;border-top:1px solid #39405f}footer{margin-top:36px;color:#bac6e8;font-size:14px}
 a{overflow-wrap:anywhere;text-underline-offset:4px}nav a:first-child{display:flex;gap:10px;align-items:center;margin-right:auto;text-decoration:none}h2{font-size:21px;color:#ffd264}section h2{font-size:32px;color:white}section p{line-height:1.8}.contact{padding:18px 20px;background:#202842;border-radius:14px;margin:20px 0}nav a{min-height:44px;display:flex;align-items:center}
+</style><style>
+html{background:#101529}article{scroll-margin-top:20px}article+article{margin-top:38px;border-top:1px solid #435171;padding-top:18px}
+nav{gap:10px 16px}nav a{font-size:16px}nav.languages{justify-content:flex-start;margin:10px 0 0;gap:2px 8px}nav.languages a{padding:4px 9px;border-radius:10px;min-height:42px;font-size:14px}nav.languages a[aria-current]{background:#252f51;color:#fff;text-decoration:none}
+nav.languages a:first-child{margin-right:0;text-decoration:underline}nav.languages a:first-child[aria-current]{text-decoration:none}h1{margin:30px 0 18px}p{max-width:69ch}.cover{border-left:4px solid #81eac0;padding:0 16px;color:#fff;font-size:19px}.contact{overflow-wrap:anywhere}a:focus-visible{outline:3px solid #ffd264;outline-offset:3px}
+@supports selector(:has(*)){article{display:none}article:target,main:not(:has(article:target)) article:first-child{display:block}article+article{margin:0;border:0;padding:0}}
+@media(max-width:390px){body{padding:20px 15px 40px}nav{gap:9px}nav.languages{gap:2px}nav.languages a{font-size:13px;padding:4px 6px}h1{font-size:30px}}
 </style></head><body>
-<div id="en"><nav><a href="index.html"><img alt="" width="48" height="48" src="pip.png"><strong>Pip Arcade</strong></a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="#zh" lang="zh-Hans">简体中文</a></nav></div>
 <main>
+<article id="en" lang="en-US"><nav><a href="index.html#en"><img alt="" width="48" height="48" src="pip.png"><strong>Pip Arcade</strong></a><a href="support.html#en">Support</a><a href="privacy.html#en">Privacy</a></nav>
+<nav class="languages" aria-label="Language"><a href="#en" lang="en-US" aria-current="page">English (US)</a><a href="#au" lang="en-AU">English (AU)</a><a href="#zh" lang="zh-Hans">简体中文</a></nav>
 <h1>Game support</h1>
+<h2>Can I play on a flight?</h2><p>Download Pip Arcade before you leave. All 10 games work in airplane mode, including Two players in Sunset Split and 2 Players in Four in a Row.</p>
 <p class="contact">Need a hand? Email <a href="mailto:thinkworldpublic@163.com">thinkworldpublic@163.com</a> with the game, your iPhone model, iOS version and what happened. Please leave out personal details.</p>
-<h2>Can I stop mid-game?</h2><p>Use the back arrow, then tap Resume on that cartridge later. Each game keeps one save on this device. Snake and Brick Rally wait for your input when reloaded.</p>
-<h2>How do we play together?</h2><p>Open Four in a Row and choose 2 Players. Yellow starts. Tap a column, then pass the phone. Connect four horizontally, vertically or diagonally to win.</p>
+<h2>Can I stop mid-game?</h2><p>Use Pause and Save &amp; exit where available, or tap the back arrow. Tap that game on the shelf to pick up where you left off. Each game keeps one active round on this device. Snake and Brick Rally wait for your input when reloaded.</p>
+<h2>How do we race on one phone?</h2><p>In Sunset Split, tap Two players and pick a road. Pass the phone after the first run. The second driver follows the first car’s ghost. You get 45 seconds each. Fastest wins. If neither finishes, distance decides. A rematch switches the order.</p>
+<h2>How do I use the green arrows?</h2><p>There are three boost strips on each track. Run the center of the car over the arrows with the brake released. If you’ve just hit another car, wait until you recover. Each strip works once per run. On a five-stage route it also earns 300 points. In Time trial and Two players, it’s the time you save that counts.</p>
+<h2>Which route gets my time?</h2><p>Pick a route on the map and follow the star at each fork. If you take a different turn, your time counts toward the route you actually drove. Each of the 16 routes keeps its own best time. Repeat one to compare all five stages with your best run. A minus means you were faster on that stage.</p>
+<h2>What do the markers mean?</h2><p>In Time trial, the gold tick shows your fastest run on that road. Finish within 45 seconds to save a ghost. Bronze, silver and gold times vary by road. These medals are separate from the 15 shelf challenges that unlock paint.</p>
+<h2>Where can I find the other five games?</h2><p>Look under Classics on the home screen. A play icon marks a saved round. A star means you’ve earned today’s stamp.</p>
+<h2>Can I keep my score between flights?</h2><p>In Tidebreak, choose Next after a win. You can leave at the stage results and come back later. For a five-stage record, start at stage one and clear all five in order.</p>
+<h2>How do we play Four in a Row?</h2><p>Open Four in a Row and choose 2 Players. Yellow starts. Tap a column, then pass the phone. Connect four horizontally, vertically or diagonally to win.</p>
 <h2>How do I place a block precisely?</h2><p>Tap a piece, then tap where its top left corner should go. For some shapes that corner is empty. When dragging, look just above your finger for the preview.</p>
+<h2>Do I have to guess in Minesweeper?</h2><p>Every new board can be solved using the clues and the mine count. If you get stuck, check your flags.</p>
 <h2>Why won’t a number open nearby squares?</h2><p>In Minesweeper, first check that the number of flags matches the clue. Select Dig, then tap the number. A misplaced flag can still cost you the game.</p>
-<h2>How do I start over?</h2><p>Tap Pause, then Restart. Use the question mark for rules and stamp goals. The gear on the shelf opens sound and haptic settings.</p>
-
-<section id="zh" lang="zh-Hans"><nav><a href="index.html#zh">首页</a><a href="support.html#zh">帮助</a><a href="privacy.html#zh">隐私</a><a href="#en" lang="en">English</a></nav>
-<h2>游戏帮助</h2>
-<h3>下车了，怎么留住这一局？</h3>
-<p>点左上角返回，卡带上会显示「继续上局」。每款都能留一局。贪吃蛇和打砖块读档后会等你点继续或发球。分数和存档保存在本机。</p>
-<h3>两个人怎么下棋？</h3>
+<h2>How do I start over?</h2><p>In a classic game, tap Pause, then Restart. Use the question mark for rules and stamp goals. The gear on the shelf opens sound and haptic settings.</p>
+</article>
+<article id="au" lang="en-AU"><nav><a href="index.html#au"><img alt="" width="48" height="48" src="pip.png"><strong>Pip Arcade</strong></a><a href="support.html#au">Support</a><a href="privacy.html#au">Privacy</a></nav>
+<nav class="languages" aria-label="Language"><a href="#en" lang="en-US">English (US)</a><a href="#au" lang="en-AU" aria-current="page">English (AU)</a><a href="#zh" lang="zh-Hans">简体中文</a></nav>
+<h1>Game support</h1>
+<h2>Can I play on a flight?</h2><p>Download Pip Arcade before you leave. All 10 games work in flight mode, including Two players in Sunset Split and 2 Players in Four in a Row.</p>
+<p class="contact">Need a hand? Email <a href="mailto:thinkworldpublic@163.com">thinkworldpublic@163.com</a> with the game, your iPhone model, iOS version and what happened. Please leave out personal details.</p>
+<h2>Can I stop mid-game?</h2><p>Use Pause and Save &amp; exit where available, or tap the back arrow. Tap that game on the shelf to pick up where you left off. Each game keeps one active round on this device. Snake and Brick Rally wait for your input when reloaded.</p>
+<h2>How do we race on one phone?</h2><p>In Sunset Split, tap Two players and pick a road. Pass the phone after the first run. Your mate races the ghost of your car. You get 45 seconds each. The quicker finish wins. If neither finishes, distance decides. A rematch switches the order.</p>
+<h2>How do I use the green arrows?</h2><p>There are three boost strips on each track. Run the centre of the car over the arrows with the brake released. If you’ve just hit another car, wait until you recover. Each strip works once per run. On a five-stage route it also earns 300 points. In Time trial and Two players, it’s the time you save that counts.</p>
+<h2>Which route gets my time?</h2><p>Pick a route on the map and follow the star at each fork. If you take a different turn, your time counts towards the route you actually drove. Each of the 16 routes keeps its own best time. Repeat one to compare all five stages with your best run. A minus means you were quicker on that stage.</p>
+<h2>What do the markers mean?</h2><p>In Time trial, the gold tick shows your fastest run on that road. Finish within 45 seconds to save a ghost. Bronze, silver and gold times vary by road. These medals are separate from the 15 shelf challenges that unlock paint.</p>
+<h2>Where can I find the other five games?</h2><p>Look under Classics on the home screen. A play icon marks a saved round. A star means you’ve earned today’s stamp.</p>
+<h2>Can I keep my score between flights?</h2><p>In Tidebreak, choose Next after a win. You can leave at the stage results and come back later. For a five-stage record, start at stage one and clear all five in order.</p>
+<h2>How do we play Four in a Row?</h2><p>Open Four in a Row and choose 2 Players. Yellow starts. Tap a column, then pass the phone. Connect four horizontally, vertically or diagonally to win.</p>
+<h2>How do I place a block precisely?</h2><p>Tap a piece, then tap where its top left corner should go. For some shapes that corner is empty. When dragging, look just above your finger for the preview.</p>
+<h2>Do I have to guess in Minesweeper?</h2><p>Every new board can be solved using the clues and the mine count. If you get stuck, check your flags.</p>
+<h2>Why won’t a number open nearby squares?</h2><p>In Minesweeper, first check that the number of flags matches the clue. Select Dig, then tap the number. A misplaced flag can still cost you the game.</p>
+<h2>How do I start over?</h2><p>In a classic game, tap Pause, then Restart. Use the question mark for rules and stamp goals. The gear on the shelf opens sound and haptic settings.</p>
+</article>
+<article id="zh" lang="zh-Hans"><nav><a href="index.html#zh"><img alt="" width="48" height="48" src="pip.png"><strong>豆仔街机</strong></a><a href="support.html#zh">帮助</a><a href="privacy.html#zh">隐私</a></nav>
+<nav class="languages" aria-label="切换语言"><a href="#en" lang="en-US">English (US)</a><a href="#au" lang="en-AU">English (AU)</a><a href="#zh" lang="zh-Hans" aria-current="page">简体中文</a></nav>
+<h1>游戏帮助</h1>
+<h2>坐飞机能玩吗？</h2><p>出发前下载好就行。十款游戏都能在飞行模式下玩，包括同一部手机上的双人赛车和四子连线。</p>
+<h2>下车了，怎么留住这一局？</h2>
+<p>有暂停键时，先暂停，再选「存档并返回」或点返回箭头。下次点首页同一款游戏就能接着玩。每款各留一局。贪吃蛇和打砖块读档后会等你点继续或发球。分数和存档保存在本机。</p>
+<h2>一部手机怎么比赛车？</h2>
+<p>打开《落日岔道》，点「双人对决」选赛道。第一位跑完交出手机，第二位追着第一位的车影跑。每人限时 45 秒，用时短的赢。都没冲线就看谁跑得远。再比一轮，交换出发顺序。</p>
+<h2>绿色箭头怎么用？</h2><p>每段赛道有三条加速带。松开刹车，让车身中间压过箭头。刚撞过车，要等车恢复才能加速。一条带每局只能用一次。跑五段长途时，每条还加 300 分。单段计时和双人对决看用时，不比分数。</p>
+<h2>岔路走错了，成绩算在哪条路上？</h2><p>路线图上选好路线，岔路口跟着星号走。中途拐去了别处，成绩就记在实际跑完的那条路上。十六条路线各有一份最快纪录。再跑同一条路，结算时能看到五段各自的差距。负数表示这一段比个人最佳那趟更快。</p>
+<h2>金色刻度和奖牌是什么意思？</h2>
+<p>单段计时里，金色刻度表示你最快那一趟的位置。45 秒内冲线就能留下车影。各段有自己的金银铜目标。想解锁车漆，去首页看「街机挑战」里的 15 项任务，计时赛奖牌单独计算。</p>
+<h2>还有五款游戏在哪儿？</h2>
+<p>首页「经典小游戏」一排有五款。左下角有三角的能接着玩，右上角有星星的已经拿到了今天的印章。</p>
+<h2>怎么保留破浪突击的总分？</h2>
+<p>过关后选「下一关」。也可以从结算页返回大厅，下次打开再接着闯。想留下五关总分纪录，需要从第一关开始连续打完五关。</p>
+<h2>两个人怎么下棋？</h2>
 <p>打开四子连线，选「双人」。黄星先手，点任意一列落子，把手机递过去。横、竖或斜着连成四颗就赢了。</p>
-<h3>方块被手指挡住怎么办？</h3>
+<h2>方块被手指挡住怎么办？</h2>
 <p>先轻点一块，再点棋盘上它要放的位置。对齐的是整块形状的左上角，包括空出来的角。拖动时，落点会显示在手指上方。</p>
-<h3>扫雷点数字怎么没反应？</h3><p>先看周围旗数和数字是否相同。选「挖开」，再点数字。旗插错了也可能踩雷。</p>
-<h3>怎么重新开局？</h3><p>点右上角暂停键，再选「重新开始」。问号里有每款的玩法和今天的印章条件。音效和按键振动可以在首页右上角的设置里关闭。</p>
-<h3>还有问题？</h3>
+<h2>扫雷最后两格要靠猜吗？</h2><p>新开的每一盘，都能靠已翻开的数字和雷数推完。卡住时先核对插旗的位置。</p>
+<h2>扫雷点数字怎么没反应？</h2><p>先看周围旗数和数字是否相同。选「挖开」，再点数字。旗插错了也可能踩雷。</p>
+<h2>怎么重新开局？</h2><p>经典小游戏里点右上角暂停键，再选「重新开始」。问号里有玩法和今天的印章条件。音效和按键振动可以在首页右上角的设置里关闭。</p>
+<h2>还有问题？</h2>
 <p><a href="mailto:thinkworldpublic@163.com">thinkworldpublic@163.com</a>。请写明游戏名称、手机型号、iOS 版本和出错前的操作。不需要账号信息。</p>
-</section></main>
-<footer>Pip Arcade · 1.0.0 · 2026-12-19</footer>
+</article>
+</main>
+<footer>Pip Arcade · 1.0.0 · 2026-12-26</footer>
 </body></html>
